@@ -1,8 +1,12 @@
-# COSMIC Text
+# COSMIC Text (Ignit fork)
 
-[![crates.io](https://img.shields.io/crates/v/cosmic-text.svg)](https://crates.io/crates/cosmic-text)
-[![docs.rs](https://docs.rs/cosmic-text/badge.svg)](https://docs.rs/cosmic-text)
-![license](https://img.shields.io/crates/l/cosmic-text.svg)
+> This is the Ignit fork of `cosmic-text`, published as `ignit-cosmic-text`.
+> It keeps the `cosmic_text` library name and tracks upstream commit
+> `19cca2bd90e73e20614964f06d44240e71e503b3`.
+
+[![crates.io](https://img.shields.io/crates/v/ignit-cosmic-text.svg)](https://crates.io/crates/ignit-cosmic-text)
+[![docs.rs](https://docs.rs/ignit-cosmic-text/badge.svg)](https://docs.rs/ignit-cosmic-text)
+![license](https://img.shields.io/crates/l/ignit-cosmic-text.svg)
 [![Rust workflow](https://github.com/pop-os/cosmic-text/workflows/Rust/badge.svg?event=push)](https://github.com/pop-os/cosmic-text/actions)
 
 Pure Rust multi-line text handling.
