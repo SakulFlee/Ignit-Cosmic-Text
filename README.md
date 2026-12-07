@@ -1,5 +1,9 @@
 # COSMIC Text (Ignit fork)
 
+> [!WARNING]
+> This fork has been **ARCHIVED** and is no longer maintained or updated, as Ignit versions 1.7 and later replaced Iced with a custom made UI system instead!
+> For it's replacement, check the [ui crate](https://gitlab.com/ignit-gfx/Ignit/-/tree/main/Crates/ui).
+
 > This is the Ignit fork of `cosmic-text`, published as `ignit-cosmic-text`.
 > It keeps the `cosmic_text` library name and tracks upstream commit
 > `19cca2bd90e73e20614964f06d44240e71e503b3`.
